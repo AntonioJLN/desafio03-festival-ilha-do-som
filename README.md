@@ -9,7 +9,7 @@ O festival esgotou os ingressos, mas a operação dos bares e da praça de alime
 | Antônio José Lobato Nogueira | [Ciência de Dados] |
 | Lysia Catarina Silva Cunha | [Ciência de Dados] |
 | Carla Helaine Monteiro Vieira | [Ciência de Dados] |
-| Eduarda da Silva Serejo | [Ciência de Dados] |
+| Eduarda  da Silva Serejo | [Ciência de Dados] |
 | Rita de Cássia de Jesus Pinheiro | [Ciência de Dados] |
 
 ## Ferramenta usada
