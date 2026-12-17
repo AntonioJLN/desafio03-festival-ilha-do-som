@@ -6,11 +6,11 @@ O festival esgotou os ingressos, mas a operação dos bares e da praça de alime
 
 | Integrante | Trilha |
 |---|---|
-| Antônio José Lobato Nogueira | [Ciência de Dados ou Automação] |
-| Lysia Catarina Silva Cunha | [Ciência de Dados ou Automação] |
-| Carla Helaine Monteiro Vieira | [Ciência de Dados ou Automação] |
-| Eduarda da Silva Serejo | [Ciência de Dados ou Automação] |
-| Rita de Cássia de Jesus Pinheiro | [Ciência de Dados ou Automação] |
+| Antônio José Lobato Nogueira | [Ciência de Dados] |
+| Lysia Catarina Silva Cunha | [Ciência de Dados] |
+| Carla Helaine Monteiro Vieira | [Ciência de Dados] |
+| Eduarda da Silva Serejo | [Ciência de Dados] |
+| Rita de Cássia de Jesus Pinheiro | [Ciência de Dados] |
 
 ## Ferramenta usada
 
